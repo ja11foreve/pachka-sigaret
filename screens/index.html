@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0D0E">
+<title>Обзор экранов — Ритм потока</title>
+<meta name="description" content="Как выглядит приложение «Ритм потока»: все экраны с подписями — свободный режим, «Курильщик», тихий экран, «Тяга», статистика, ритмы, настройки.">
+<style>
+@font-face { font-family: "Lora"; src: url("fonts/Lora-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("fonts/Lora-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+:root {
+  --bg: #0B0D0E; --surface: #14181A; --text: #EAE6DF; --muted: #8D918F;
+  --muted-light: #B5B1A9; --accent: #D9C5A0; --stroke: #2A2F31;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  -webkit-font-smoothing: antialiased; line-height: 1.5;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 26px 20px 56px; }
+header {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  font-size: 14px;
+}
+.brand {
+  color: var(--accent); text-decoration: none; font-size: 12px;
+  letter-spacing: .08em; text-transform: uppercase; font-weight: 600;
+}
+header nav a { color: var(--muted-light); text-decoration: none; margin-left: 18px; }
+header nav a:hover { color: var(--text); }
+.eyebrow {
+  margin: 46px 0 0; font-size: 11px; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--muted); font-weight: 600;
+}
+h1 {
+  font-family: "Lora", Georgia, serif; font-weight: 600;
+  font-size: clamp(34px, 6vw, 54px); line-height: 1.05;
+  letter-spacing: -0.015em; margin: 10px 0 14px;
+}
+.lead { max-width: 660px; color: var(--muted-light); font-size: 16px; line-height: 1.6; margin: 0; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 44px 28px; margin-top: 44px;
+}
+figure { margin: 0; }
+figure img {
+  display: block; width: 100%; height: auto; border-radius: 22px;
+  border: 1px solid var(--stroke); background: var(--surface);
+}
+figcaption { margin-top: 14px; }
+.num {
+  display: block; font-size: 11px; letter-spacing: .16em;
+  color: var(--accent); font-weight: 600; margin-bottom: 6px;
+}
+figcaption b { display: block; font-size: 16px; font-weight: 600; line-height: 1.3; margin-bottom: 6px; }
+figcaption p { margin: 0; color: var(--muted-light); font-size: 14px; line-height: 1.55; }
+footer {
+  margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--stroke);
+  display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center;
+  justify-content: space-between; color: var(--muted); font-size: 14px;
+}
+footer p { margin: 0; }
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 560px) {
+  .wrap { padding: 20px 16px 44px; }
+  .grid { grid-template-columns: 1fr; gap: 36px; }
+  figure { max-width: 360px; margin: 0 auto; }
+  .eyebrow { margin-top: 32px; }
+  header { font-size: 13px; }
+  header nav a { margin-left: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="brand" href="../fdroid/">Ритм потока</a>
+  <nav>
+    <a href="https://github.com/ja11foreve/pachka-sigaret/releases/latest">Скачать APK</a>
+    <a href="https://github.com/ja11foreve/pachka-sigaret-android">Исходный код</a>
+  </nav>
+</header>
+
+<main>
+  <p class="eyebrow">Ритм потока</p>
+  <h1>Обзор экранов</h1>
+  <p class="lead">Двенадцать экранов приложения: свободный режим и «Курильщик», тихий экран, «Тяга» с волной и планом, статистика «Сегодня», ритмы дыхания, настройки и быстрые команды. Снято на Android 15 (эмулятор, 1080×2400), версия 1.18, 26 декабря 2026.</p>
+
+  <div class="grid">
+
+    <figure>
+      <img src="01-free.png" width="720" height="1600" loading="eager" decoding="async" alt="Главный экран, свободный режим: круг с лёгкими, мантра «Я МОГУ», плеер и кнопка «Тяга»">
+      <figcaption>
+        <span class="num">01</span>
+        <b>Свободный режим</b>
+        <p>Круг с лёгкими: на вдохе растёт, на выдохе сжимается и выпускает дым. Над кругом — живая мантра «Я МОГУ», под ним — ритм, звук, музыка и кнопка «Тяга». «Сегодня: N циклов» считает завершённые циклы за день.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="02-smoker.png" width="720" height="1600" loading="lazy" decoding="async" alt="Режим «Курильщик»: сессия 1 из 16, полоска-сигарета под кругом">
+      <figcaption>
+        <span class="num">02</span>
+        <b>«Курильщик»</b>
+        <p>Сессия из 16 циклов: под кругом — полоска-сигарета, она заполняется с каждым циклом. После сессии — перерыв, счётчик сигарет за день и точное напоминание «Можно закурить».</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="03-quiet.png" width="720" height="1600" loading="lazy" decoding="async" alt="Тихий экран: большой круг, бусины-мала, мантра и фаза">
+      <figcaption>
+        <span class="num">03</span>
+        <b>Тихий экран</b>
+        <p>Большой круг, бусины-мала (один цикл — одна бусина) и мантра с фазой. Вход — по кнопке в углу круга; экран не гаснет, есть блокировка.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="04-wave.png" width="720" height="1600" loading="lazy" decoding="async" alt="Экран «Тяга»: волна, чёрный кот на подъёме, таймер 2:07 и подсказка 4 из 12">
+      <figcaption>
+        <span class="num">04</span>
+        <b>«Тяга»: волна</b>
+        <p>Три минуты, чтобы переждать тягу: 12 подсказок по стадиям волны (подъём, пик, спад, почти прошло), таймер и чёрный кот, который идёт по кривой. Подсказки можно листать стрелками или свайпом.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="05-wave-end.png" width="720" height="1600" loading="lazy" decoding="async" alt="Экран «Тяга»: кот у правого края волны, 0:08, подсказка 12 из 12">
+      <figcaption>
+        <span class="num">05</span>
+        <b>«Тяга»: конец волны</b>
+        <p>Кот доходит до правого края, подсказка 12/12 — «Ты учишь тело справляться». Через несколько секунд — экран «Волна прошла».</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="06-plan.png" width="720" height="1600" loading="lazy" decoding="async" alt="Шторка «План на следующий раз»: пресеты, «Мои», срок действия">
+      <figcaption>
+        <span class="num">06</span>
+        <b>План на следующий раз</b>
+        <p>Что сделать, когда снова потянет: дыхание, «Тяга», вода, отвлечься или своё действие. Срок — «только на следующий раз» или «пока не изменю». План виден на волне и на итоге.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="07-done.png" width="720" height="1600" loading="lazy" decoding="async" alt="Экран итога «Волна прошла», строка плана, кнопки «Готово» и «Ещё раз»">
+      <figcaption>
+        <span class="num">07</span>
+        <b>Волна прошла</b>
+        <p>Итог трёх минут и строка плана. «Готово» закрывает волну, «Ещё раз» запускает новую.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="08-today.png" width="720" height="1600" loading="lazy" decoding="async" alt="Шторка «Сегодня»: 147 циклов и 47 минут дыхания">
+      <figcaption>
+        <span class="num">08</span>
+        <b>Статистика «Сегодня»</b>
+        <p>Шторка по нажатию на «Сегодня: …»: циклы, время дыхания в часах-минутах и минутах; в «Курильщике» — сигареты и циклы дыхания.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="09-rhythms.png" width="720" height="1600" loading="lazy" decoding="async" alt="Диалог «Ритм дыхания»: пресеты с формулами и описаниями">
+      <figcaption>
+        <span class="num">09</span>
+        <b>Ритм дыхания</b>
+        <p>Восемь пресетов с формулой и описанием: что это, где и когда применять, как дышать. У каждого свой вдох, задержка, выдох и пауза; есть «Свой ритм».</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="10-settings-sound.png" width="720" height="1600" loading="lazy" decoding="async" alt="Настройки: звук дыхания и «Дышащая музыка»">
+      <figcaption>
+        <span class="num">10</span>
+        <b>Настройки: звук</b>
+        <p>Звук дыхания — прибой, лес или синтез; «Дышащая музыка»: громкость трека плавно следует за фазами дыхания.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="11-settings.png" width="720" height="1600" loading="lazy" decoding="async" alt="Настройки: слово «Тяги», плитка в шторке, виджет, мантра и вибро-подсказки">
+      <figcaption>
+        <span class="num">11</span>
+        <b>Настройки: «Тяга», плитка, виджет</b>
+        <p>Своё слово для «Тяги» (по умолчанию «курение»), плитка в шторке, виджет 1×1 на домашнем экране, живая мантра и вибро-подсказки.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="12-quick-settings.png" width="720" height="1600" loading="lazy" decoding="async" alt="Быстрые настройки Android: плитка «Тяга» и медиа-плеер с полосой перемотки">
+      <figcaption>
+        <span class="num">12</span>
+        <b>Быстрые настройки</b>
+        <p>Плитка «Тяга» запускает волну из шторки в одно касание. Рядом — медиа-плеер с перемоткой по полосе.</p>
+      </figcaption>
+    </figure>
+
+  </div>
+</main>
+
+<footer>
+  <p>Ритм потока · обзор экранов · Android 15, 1080×2400, 1.18</p>
+  <p>
+    <a href="https://github.com/ja11foreve/pachka-sigaret/releases/latest">Релизы</a> ·
+    <a href="https://github.com/ja11foreve/pachka-sigaret-android">Исходный код</a> ·
+    <a href="../">Политика</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

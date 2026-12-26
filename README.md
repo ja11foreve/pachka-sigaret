@@ -6,6 +6,7 @@ Android-приложение для дыхательных упражнений 
 
 - **APK (Android 8.0+, ~13 МБ):** [pachka-sigaret-1.18.apk](https://github.com/ja11foreve/pachka-sigaret/releases/latest)
 - **Политика конфиденциальности:** https://ja11foreve.github.io/pachka-sigaret/
+- **Обзор экранов:** https://ja11foreve.github.io/pachka-sigaret/screens/
 
 ## Установка
 
